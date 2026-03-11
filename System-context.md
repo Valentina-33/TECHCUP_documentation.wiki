@@ -1,6 +1,6 @@
 # System context
 
-## C4 level 1: Context diagram:
+## C4 level 1: Context diagram
 
 <img width="1720" height="783" alt="Context-diagram" src="https://github.com/user-attachments/assets/5aec82c1-382b-4b0e-af86-3a9ee9e94712" />
 
