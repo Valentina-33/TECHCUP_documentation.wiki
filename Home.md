@@ -12,4 +12,3 @@ statistics tracking, and tournament organization.
 - Non-Functional requirements
 - User stories
 - Use cases
-- Diagrams
