@@ -6,7 +6,7 @@ The following actors interact with the TECHCUP web application:
 
 | Role                 | Description                                              |
 |----------------------|----------------------------------------------------------|
-| Participant          | User who registers in the system to participate in the tournament as a player. This actor may be a student, graduate, professor, administrative staff member, or family member.       |
+| Participant         | User who registers in the system to participate in the tournament as a player. This actor may be a student, graduate, professor, administrative staff member, or family member.       |
 | Captain              | Participant responsible for creating and managing a team.                             |
 | Organizer            | User responsible for configuring and managing the tournament.                 |
 | Referee              | User responsible for consulting match information and officiating games.         |
