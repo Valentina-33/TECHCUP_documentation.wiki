@@ -18,8 +18,8 @@
 | US-14 | FR-11 |
 | US-15 | FR-16, FR-18 |
 | US-16 | FR-17 |
-| US-17 | NFR-03 |
-| US-18 | NFR-04 |
+| US-17 | NFR-01 |
+| US-18 | NFR-02 |
 
 
 ## Links between user stories and funtional and/or non-functional requirements
@@ -242,7 +242,7 @@ Here we present the user stories defined by our team. Each user story is linked 
 | **Description** | *AS an administrator I WANT to manage user roles and permissions SO THAT the platform remains secure and each user can only access the functions allowed for their role.* |
 | **Priority** | *High* |
 | **Priority explanation** | *Because role-based control is essential for system security.* |
-| **Related functional requirement(s)** | *NFR-03 Role-based access control* |
+| **Related functional requirement(s)** | *NFR-01 Role-based access control* |
 | **RFR explanation** | *Role-based access control ensures that users can only perform actions permitted by their assigned role in the system.* |
 
 
@@ -255,5 +255,5 @@ Here we present the user stories defined by our team. Each user story is linked 
 | **Description** | *AS an administrator I WANT to review audit logs of relevant system actions SO THAT I can monitor activity, ensure traceability, and detect possible misuse of the platform.* |
 | **Priority** | *Medium* |
 | **Priority explanation** | *Because audit monitoring supports accountability, security, and administrative control of the platform.* |
-| **Related functional requirement(s)** | *NFR-04 Audit logging* |
+| **Related functional requirement(s)** | *NFR-02 Audit logging* |
 | **RFR explanation** | *Audit logging allows administrators to monitor important system actions and maintain traceability of platform activities.* |
