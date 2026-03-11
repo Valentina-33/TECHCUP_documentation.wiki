@@ -29,7 +29,7 @@
 |------|-------------|
 | **ID** | FR-01 |
 | *Requirement name** | User registration |
-| **Description** | *The system must allow users to register in the platform in order to participate in the tournament* |
+| **Description** | *The system must allow users to register in the platform in order to participate in the tournament.* |
 | **Preconditions** | *The user must belong to one of the allowed categories: student, graduate, professor, administrative staff member or family member.* |
 | **Actor** | *Participant* |
 | **Main flow** | 1. The actor accesses the registration page. <br>2. The actor enters the required personal information. <br>3. The actor submits the registration form. <br>4. The system validates the information. <br>5. The system creates the user account successfully. |
@@ -40,108 +40,108 @@
 | Field | Description |
 |------|-------------|
 | **ID** | FR-02 |
-| **Requirement Name** | User authentication |
+| **Requirement name** | User authentication |
 | **Description** | *The system must allow registered users to authenticate in the platform using their credentials in order to access the system functionalities according to their role.* |
 | **Preconditions** | *The user must already be registered in the system and have valid login credentials.* |
 | **Actor** | *Participant: Captain, Organizer, Referee, Administrator* |
-| **Main Flow** | 1. The actor accesses the login page. <br>2. The actor enters their credentials. <br>3. The system validates the credentials. <br>4. The system grants access according to the user's role. |
-| **Use Case Diagram** | *Image FR-02 available in folder /uml* ![FR-02](../uml/RF-02.jpeg) |
+| **Main flow** | 1. The actor accesses the login page. <br>2. The actor enters their credentials. <br>3. The system validates the credentials. <br>4. The system grants access according to the user's role. |
+| **Use case diagram** | *Image FR-02 available in folder /uml* ![FR-02](../uml/RF-02.jpeg) |
 | **Postconditions** | *The authenticated user gains access to the platform and can interact with the system according to their permissions.* |
 
 ## FR-03 - Sports profile management
 | Field | Description |
 |------|-------------|
 | **ID** | FR-03 |
-| **Requirement Name** | Sports profile management |
+| **Requirement name** | Sports profile management |
 | **Description** | *The system must allow participants to create and update their sports profile, including playing positions, jersey number, and profile photo.* |
 | **Preconditions** | *The participant must be authenticated in the system.* |
 | **Actor** | *Participant* |
-| **Main Flow** | 1. The participant accesses the profile management section. <br>2. The participant enters or updates sports profile information. <br>3. The participant saves the changes. <br>4. The system validates and stores the information. |
-| **Use Case Diagram** | *Image FR-03 available in folder /uml* ![FR-03](../uml/RF-03.jpeg) |
+| **Main flow** | 1. The participant accesses the profile management section. <br>2. The participant enters or updates sports profile information. <br>3. The participant saves the changes. <br>4. The system validates and stores the information. |
+| **Use case diagram** | *Image FR-03 available in folder /uml* ![FR-03](../uml/RF-03.jpeg) |
 | **Postconditions** | *The participant’s sports profile information is stored and available for team captains to consult.* |
 
 ## FR-04 - Player availability management
 | Field | Description |
 |------|-------------|
 | **ID** | FR-04 |
-| **Requirement Name** | Player availability management |
+| **Requirement name** | Player availability management |
 | **Description** | *The system must allow participants to indicate their availability to join a team so that captains can contact them.* |
 | **Preconditions** | *The participant must be authenticated and have a completed sports profile.* |
 | **Actor** | *Participant* |
-| **Main Flow** | 1. The participant accesses the availability settings. <br>2. The participant marks themselves as available for recruitment. <br>3. The system updates the availability status. |
-| **Use Case Diagram** | *Image FR-04 available in folder /uml* ![FR-04](../uml/RF-04.jpeg) |
+| **Main flow** | 1. The participant accesses the availability settings. <br>2. The participant marks themselves as available for recruitment. <br>3. The system updates the availability status. |
+| **Use case diagram** | *Image FR-04 available in folder /uml* ![FR-04](../uml/RF-04.jpeg) |
 | **Postconditions** | *The participant appears as available for team recruitment searches performed by captains.* |
 
 FR-05 - Team creation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-05 |
-| **Requirement Name** | Team creation |
+| **Requirement name** | Team creation |
 | **Description** | *The system must allow a participant acting as a captain to create a team for the tournament.* |
 | **Preconditions** | *The participant must be authenticated and must not belong to another team.* |
 | **Actor** | *Captain* |
-| **Main Flow** | 1. The captain accesses the team creation interface. <br>2. The captain enters the required team information. <br>3. The captain confirms the creation of the team. <br>4. The system validates the information and creates the team. |
-| **Use Case Diagram** | *Image FR-05 available in folder /uml* ![FR-05](../uml/RF-05.jpeg) |
+| **Main flow** | 1. The captain accesses the team creation interface. <br>2. The captain enters the required team information. <br>3. The captain confirms the creation of the team. <br>4. The system validates the information and creates the team. |
+| **Use case diagram** | *Image FR-05 available in folder /uml* ![FR-05](../uml/RF-05.jpeg) |
 | **Postconditions** | *A new team is created in the system and the captain becomes the team manager.* |
 
 ## FR-06 - Team configuration
 | Field | Description |
 |------|-------------|
 | **ID** | FR-06 |
-| **Requirement Name** | Team configuration |
+| **Requirement name** | Team configuration |
 | **Description** | *The system must allow captains to configure their team information, including team name, crest, and uniform colors.* |
 | **Preconditions** | *The captain must have an existing team and be authenticated in the system.* |
 | **Actor** | *Captain* |
-| **Main Flow** | 1. The captain accesses the team configuration page. <br>2. The captain enters or updates team information. <br>3. The captain saves the changes. <br>4. The system validates and stores the updated information. |
-| **Use Case Diagram** | *Image FR-06 available in folder /uml* ![FR-06](../uml/RF-06.jpeg) |
+| **Main flow** | 1. The captain accesses the team configuration page. <br>2. The captain enters or updates team information. <br>3. The captain saves the changes. <br>4. The system validates and stores the updated information. |
+| **Use case diagram** | *Image FR-06 available in folder /uml* ![FR-06](../uml/RF-06.jpeg) |
 | **Postconditions** | *The team information is updated and available to other participants in the platform.* |
 
 ## FR-07 - Player search
 | Field | Description |
 |------|-------------|
 | **ID** | FR-07 |
-| **Requirement Name** | Player search |
+| **Requirement name** | Player search |
 | **Description** | *The system must allow captains to search for participants using filters such as playing position, semester, age, gender, name, or identification number.* |
 | **Preconditions** | *The captain must be authenticated and have a team created.* |
 | **Actor** | *Captain* |
-| **Main Flow** | 1. The captain accesses the player search interface. <br>2. The captain selects the desired search filters. <br>3. The system processes the query. <br>4. The system displays a list of matching participants. |
-| **Use Case Diagram** | *Image FR-07 available in folder /uml* ![FR-07](../uml/RF-07.jpeg) |
+| **Main flow** | 1. The captain accesses the player search interface. <br>2. The captain selects the desired search filters. <br>3. The system processes the query. <br>4. The system displays a list of matching participants. |
+| **Use case diagram** | *Image FR-07 available in folder /uml* ![FR-07](../uml/RF-07.jpeg) |
 | **Postconditions** | *The captain can view a list of participants matching the search criteria.* |
 
 ## FR-08 - Team invitation management
 | Field | Description |
 |------|-------------|
 | **ID** | FR-08 |
-| **Requirement Name** | Team invitation management |
+| **Requirement name** | Team invitation management |
 | **Description** | *The system must allow captains to send invitations to participants and allow participants to accept or reject those invitations.* |
 | **Preconditions** | *The captain must have a team created and the participant must be available for recruitment.* |
 | **Actor** | *Captain, Participant* |
-| **Main Flow** | 1. The captain selects a participant from the search results. <br>2. The captain sends an invitation to join the team. <br>3. The participant receives the invitation. <br>4. The participant accepts or rejects the invitation. <br>5. The system updates the team roster accordingly. |
-| **Use Case Diagram** | *Image FR-08 available in folder /uml* ![FR-08](../uml/RF-08.jpeg) |
+| **Main flow** | 1. The captain selects a participant from the search results. <br>2. The captain sends an invitation to join the team. <br>3. The participant receives the invitation. <br>4. The participant accepts or rejects the invitation. <br>5. The system updates the team roster accordingly. |
+| **Use case diagram** | *Image FR-08 available in folder /uml* ![FR-08](../uml/RF-08.jpeg) |
 | **Postconditions** | *If accepted, the participant becomes a member of the team.* |
 
 FR-09 - Team membership validation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-09 |
-| **Requirement Name** | Team membership validation |
+| **Requirement name** | Team membership validation |
 | **Description** | *The system must validate that participants belong to only one team and that the team complies with the minimum (7) and maximum number of players (12) allowed.* |
 | **Preconditions** | *A participant attempts to join a team through an accepted invitation.* |
 | **Actor** | *System* |
-| **Main Flow** | 1. The participant accepts a team invitation. <br>2. The system verifies whether the participant already belongs to another team. <br>3. The system validates that the team roster size is within the allowed limits. <br>4. The system confirms or rejects the membership accordingly. |
-| **Use Case Diagram** | *Image FR-09 available in folder /uml* ![FR-09](../uml/RF-09.jpeg) |
+| **Main flow** | 1. The participant accepts a team invitation. <br>2. The system verifies whether the participant already belongs to another team. <br>3. The system validates that the team roster size is within the allowed limits. <br>4. The system confirms or rejects the membership accordingly. |
+| **Use case diagram** | *Image FR-09 available in folder /uml* ![FR-09](../uml/RF-09.jpeg) |
 | **Postconditions** | *The participant is successfully added to the team or the system prevents the action if the validation rules are not satisfied.* |
 
 FR-10 - Payment receipt upload
 | Field | Description |
 |------|-------------|
 | **ID** | FR-10 |
-| **Requirement Name** | Payment receipt upload |
+| **Requirement name** | Payment receipt upload |
 | **Description** | *The system must allow the captain or participant to upload proof of payment for the team registration fee.* |
 | **Preconditions** | *The captain must have a team registered in the tournament.* |
 | **Actor** | *Captain* |
-| **Main Flow** | 1. The captain accesses the payment submission interface. <br>2. The captain uploads the payment receipt. <br>3. The system validates the file format. <br>4. The system stores the receipt and marks the payment as pending review. |
-| **Use Case Diagram** | *Image FR-10 available in folder /uml* ![FR-10](../uml/RF-10.jpeg) |
+| **Main flow** | 1. The captain accesses the payment submission interface. <br>2. The captain uploads the payment receipt. <br>3. The system validates the file format. <br>4. The system stores the receipt and marks the payment as pending review. |
+| **Use case diagram** | *Image FR-10 available in folder /uml* ![FR-10](../uml/RF-10.jpeg) |
 | **Postconditions** | *The payment receipt is stored and awaits review by the tournament organizer.* |
 
 ## FR-11 - Payment validation
@@ -149,118 +149,118 @@ FR-10 - Payment receipt upload
 | Field | Description |
 |------|-------------|
 | **ID** | FR-11 |
-| **Requirement Name** | Payment validation |
+| **Requirement name** | Payment validation |
 | **Description** | *The system must allow the organizer to review uploaded payment receipts and update their status as approved or rejected.* |
 | **Preconditions** | *A payment receipt must have been uploaded by a team captain and be pending review.* |
 | **Actor** | *Organizer* |
-| **Main Flow** | 1. The organizer accesses the payment review section. <br>2. The system displays the list of pending payment receipts. <br>3. The organizer selects a receipt. <br>4. The organizer reviews the payment information. <br>5. The organizer approves or rejects the payment. <br>6. The system updates the payment status. |
-| **Use Case Diagram** | *Image FR-11 available in folder /uml* ![FR-11](../uml/RF-11.jpeg) |
+| **Main flow** | 1. The organizer accesses the payment review section. <br>2. The system displays the list of pending payment receipts. <br>3. The organizer selects a receipt. <br>4. The organizer reviews the payment information. <br>5. The organizer approves or rejects the payment. <br>6. The system updates the payment status. |
+| **Use case diagram** | *Image FR-11 available in folder /uml* ![FR-11](../uml/RF-11.jpeg) |
 | **Postconditions** | *The payment status is updated and the corresponding team is notified of the decision.* |
 
 ## FR-12 - Tournament creation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-12 |
-| **Requirement Name** | Tournament creation |
+| **Requirement name** | Tournament creation |
 | **Description** | *The system must allow the organizer to create a new tournament by defining basic information such as name, start date, end date, and number of teams.* |
 | **Preconditions** | *The organizer must be authenticated in the system.* |
 | **Actor** | *Organizer* |
-| **Main Flow** | 1. The organizer accesses the tournament management section. <br>2. The organizer selects the option to create a new tournament. <br>3. The organizer enters the required tournament information. <br>4. The organizer confirms the creation. <br>5. The system validates and stores the tournament information. |
-| **Use Case Diagram** | *Image FR-12 available in folder /uml* ![FR-12](../uml/RF-12.jpeg) |
+| **Main flow** | 1. The organizer accesses the tournament management section. <br>2. The organizer selects the option to create a new tournament. <br>3. The organizer enters the required tournament information. <br>4. The organizer confirms the creation. <br>5. The system validates and stores the tournament information. |
+| **Use case diagram** | *Image FR-12 available in folder /uml* ![FR-12](../uml/RF-12.jpeg) |
 | **Postconditions** | *A new tournament is created and becomes available in the system.* |
 
 ## FR-13 - Tournament configuration
 | Field | Description |
 |------|-------------|
 | **ID** | FR-13 |
-| **Requirement Name** | Tournament configuration |
+| **Requirement name** | Tournament configuration |
 | **Description** | *The system must allow the organizer to configure tournament parameters such as rules, registration deadlines, match schedules, and playing fields.* |
 | **Preconditions** | *A tournament must already exist and the organizer must be authenticated.* |
 | **Actor** | *Organizer* |
-| **Main Flow** | 1. The organizer accesses the tournament configuration section. <br>2. The organizer selects a tournament. <br>3. The organizer defines the rules and tournament parameters. <br>4. The organizer saves the configuration. <br>5. The system validates and stores the configuration. |
-| **Use Case Diagram** | *Image FR-13 available in folder /uml* ![FR-13](../uml/RF-13.jpeg) |
+| **Main flow** | 1. The organizer accesses the tournament configuration section. <br>2. The organizer selects a tournament. <br>3. The organizer defines the rules and tournament parameters. <br>4. The organizer saves the configuration. <br>5. The system validates and stores the configuration. |
+| **Use case diagram** | *Image FR-13 available in folder /uml* ![FR-13](../uml/RF-13.jpeg) |
 | **Postconditions** | *The tournament configuration is updated and applied to the competition.* |
 
 ## FR-14 - Team lineup management
 | Field | Description |
 |------|-------------|
 | **ID** | FR-14 |
-| **Requirement Name** | Team lineup management |
+| **Requirement name** | Team lineup management |
 | **Description** | *The system must allow captains to define the lineup for each match, including starters, substitutes, and player positions.* |
 | **Preconditions** | *The captain must have a registered team participating in the tournament.* |
 | **Actor** | *Captain* |
-| **Main Flow** | 1. The captain accesses the lineup management section. <br>2. The captain selects the match. <br>3. The captain assigns players to starting and substitute positions. <br>4. The captain confirms the lineup. <br>5. The system stores the lineup information. |
-| **Use Case Diagram** | *Image FR-14 available in folder /uml* ![FR-14](../uml/RF-14.jpeg) |
+| **Main flow** | 1. The captain accesses the lineup management section. <br>2. The captain selects the match. <br>3. The captain assigns players to starting and substitute positions. <br>4. The captain confirms the lineup. <br>5. The system stores the lineup information. |
+| **Use case diagram** | *Image FR-14 available in folder /uml* ![FR-14](../uml/RF-14.jpeg) |
 | **Postconditions** | *The lineup for the selected match is registered and available for consultation.* |
 
 ## FR-15 - Opponent lineup consultation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-15 |
-| **Requirement Name** | Opponent lineup consultation |
+| **Requirement name** | Opponent lineup consultation |
 | **Description** | *The system must allow participants and captains to view the lineup of the opposing team before a match.* |
 | **Preconditions** | *The lineup must have been previously registered by the opposing team.* |
 | **Actor** | *Participant, Captain* |
-| **Main Flow** | 1. The actor accesses the match information section. <br>2. The actor selects the match. <br>3. The system displays the lineup of both teams. |
-| **Use Case Diagram** | *Image FR-15 available in folder /uml* ![FR-15](../uml/RF-15.jpeg) |
+| **Main flow** | 1. The actor accesses the match information section. <br>2. The actor selects the match. <br>3. The system displays the lineup of both teams. |
+| **Use case diagram** | *Image FR-15 available in folder /uml* ![FR-15](../uml/RF-15.jpeg) |
 | **Postconditions** | *The actor can view the opposing team's lineup.* |
 
 ## FR-16 - Match result registration
 | Field | Description |
 |------|-------------|
 | **ID** | FR-16 |
-| **Requirement Name** | Match result registration |
+| **Requirement name** | Match result registration |
 | **Description** | *The system must allow the organizer to register match results including goals, scorers, and disciplinary cards.* |
 | **Preconditions** | *The match must have been previously scheduled in the system.* |
 | **Actor** | *Organizer* |
-| **Main Flow** | 1. The organizer accesses the match management section. <br>2. The organizer selects the completed match. <br>3. The organizer enters the match result and relevant statistics. <br>4. The organizer confirms the information. <br>5. The system stores the match results. |
-| **Use Case Diagram** | *Image FR-16 available in folder /uml* ![FR-16](../uml/RF-16.jpeg) |
+| **Main flow** | 1. The organizer accesses the match management section. <br>2. The organizer selects the completed match. <br>3. The organizer enters the match result and relevant statistics. <br>4. The organizer confirms the information. <br>5. The system stores the match results. |
+| **Use case diagram** | *Image FR-16 available in folder /uml* ![FR-16](../uml/RF-16.jpeg) |
 | **Postconditions** | *The match results and statistics are recorded in the system.* |
 
 ## FR-17 - Match consultation for referees
 | Field | Description |
 |------|-------------|
 | **ID** | FR-17 |
-| **Requirement Name** | Match consultation for referees |
+| **Requirement name** | Match consultation for referees |
 | **Description** | *The system must allow referees to consult match schedules including date, time, field, and teams involved.* |
 | **Preconditions** | *The referee must be authenticated in the system and matches must be scheduled.* |
 | **Actor** | *Referee* |
-| **Main Flow** | 1. The referee accesses the match consultation section. <br>2. The referee selects the relevant match. <br>3. The system displays the match information. |
-| **Use Case Diagram** | *Image FR-17 available in folder /uml* ![FR-17](../uml/RF-17.jpeg) |
+| **Main flow** | 1. The referee accesses the match consultation section. <br>2. The referee selects the relevant match. <br>3. The system displays the match information. |
+| **Use case diagram** | *Image FR-17 available in folder /uml* ![FR-17](../uml/RF-17.jpeg) |
 | **Postconditions** | *The referee can view the details of the match to be officiated.* |
 
 ## FR-18 - Standings calculation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-18 |
-| **Requirement Name** | Standings calculation |
+| **Requirement name** | Standings calculation |
 | **Description** | *The system must automatically calculate tournament standings based on match results.* |
 | **Preconditions** | *Match results must have been registered in the system.* |
 | **Actor** | *System* |
-| **Main Flow** | 1. Match results are registered in the system. <br>2. The system calculates statistics such as matches played, wins, draws, losses, goals for, goals against, and points. <br>3. The system updates the tournament standings table. |
-| **Use Case Diagram** | *Image FR-18 available in folder /uml* ![FR-18](../uml/RF-18.jpeg) |
+| **Main flow** | 1. Match results are registered in the system. <br>2. The system calculates statistics such as matches played, wins, draws, losses, goals for, goals against, and points. <br>3. The system updates the tournament standings table. |
+| **Use case diagram** | *Image FR-18 available in folder /uml* ![FR-18](../uml/RF-18.jpeg) |
 | **Postconditions** | *The standings table is updated and available for consultation.* |
 
 ## FR-19 - Knockout bracket generation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-19 |
-| **Requirement Name** | Knockout bracket generation |
+| **Requirement name** | Knockout bracket generation |
 | **Description** | *The system must automatically generate knockout stage brackets including quarterfinals, semifinals, and final matches.* |
 | **Preconditions** | *The group stage of the tournament must be completed and standings must be available.* |
 | **Actor** | *System* |
-| **Main Flow** | 1. The system identifies the qualified teams. <br>2. The system generates the knockout bracket structure. <br>3. The system schedules the corresponding matches. |
-| **Use Case Diagram** | *Image FR-19 available in folder /uml* ![FR-19](../uml/RF-19.jpeg) |
+| **Main flow** | 1. The system identifies the qualified teams. <br>2. The system generates the knockout bracket structure. <br>3. The system schedules the corresponding matches. |
+| **Use case diagram** | *Image FR-19 available in folder /uml* ![FR-19](../uml/RF-19.jpeg) |
 | **Postconditions** | *The knockout stage matches are created and visible in the tournament schedule.* |
 
 ## FR-20 - Tournament statistics consultation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-20 |
-| **Requirement Name** | Tournament statistics consultation |
+| **Requirement name** | Tournament statistics consultation |
 | **Description** | *The system must allow users to consult tournament statistics such as top scorers, match history, and team performance.* |
 | **Preconditions** | *Match results and statistics must be available in the system.* |
 | **Actor** | *Participant, Captain, Organizer* |
-| **Main Flow** | 1. The actor accesses the statistics section. <br>2. The actor selects the desired statistics category. <br>3. The system retrieves and displays the statistics. |
-| **Use Case Diagram** | *Image FR-20 available in folder /uml* ![FR-20](../uml/RF-20.jpeg) |
+| **Main flow** | 1. The actor accesses the statistics section. <br>2. The actor selects the desired statistics category. <br>3. The system retrieves and displays the statistics. |
+| **Use case diagram** | *Image FR-20 available in folder /uml* ![FR-20](../uml/RF-20.jpeg) |
 | **Postconditions** | *The requested tournament statistics are displayed to the user.* |
