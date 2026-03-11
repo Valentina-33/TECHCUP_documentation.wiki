@@ -16,7 +16,7 @@ The following actors interact with the TECHCUP web application:
 
 | Role                 | Description                                              |
 |----------------------|----------------------------------------------------------|
-| Student              | Curent student of the institution.          |
+| Student              | Current student of the institution.          |
 | Graduate             | Student who graduated from the institution.          |
 | Professor            | Academic staff member of the institution.          |
 | Administrative Staff | Non-academic staff member of the institution.          |
