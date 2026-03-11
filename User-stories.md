@@ -216,7 +216,7 @@ Here we present the user stories defined by our team. Each user story is linked 
 | **Description** | *AS an organizer I WANT to register match results, scorers, yellow cards, and red cards SO THAT the system can update standings and maintain tournament statistics automatically.* |
 | **Priority** | *High* |
 | **Priority explanation** | *Because match data is necessary for standings, statistics, and the overall progress of the tournament.* |
-| **Related functional requirement(s)** | *FR-16 Match Result Registration, FR-18 Standings calculation* |
+| **Related functional requirement(s)** | *FR-16 Match result registration, FR-18 Standings calculation* |
 | **RFR explanation** | *Match result registration allows the system to store match outcomes and automatically update tournament standings.* |
 
 
