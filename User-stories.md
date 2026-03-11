@@ -99,7 +99,7 @@ Here we present the user stories defined by our team. Each user story is linked 
 | **Description** | *AS a participant I WANT to consult tournament information such as rules, important dates, schedules, and results.* |
 | **Priority** | *High* |
 | **Priority explanation** | *Because centralized tournament information improves transparency and reduces confusion among participants.* |
-| **Related functional requirement(s)** | *FR-13 Tournament Configuration, FR-20 Tournament statistics consultation* |
+| **Related functional requirement(s)** | *FR-13 Tournament configuration, FR-20 Tournament statistics consultation* |
 | **RFR explanation** | *Tournament configuration and statistics consultation allow participants to access official competition information and results.* |
 
 
