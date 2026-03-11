@@ -40,9 +40,9 @@ Below is the list of all requirements classified according to their type.
 | NFR-04 | Layered backend architecture |
 | NFR-05 | Web frontend technology |
 | NFR-06 | Database technology |
-| NFR-07 | System Performance |
-| NFR-08 | System Availability |
-| NFR-09 | System Security |
+| NFR-07 | System performance |
+| NFR-08 | System availability |
+| NFR-09 | System security |
 
 
 ## FR-01 - User registration
