@@ -1,8 +1,8 @@
 # System context
 
-# C4 level 1: Context diagram:
+## C4 level 1: Context diagram:
 
-<img width="3720" height="2283" alt="Context-diagram" src="https://github.com/user-attachments/assets/233fd83e-5836-4313-a605-ea7de6d19e4f" />
+<img width="1720" height="783" alt="Context-diagram" src="https://github.com/user-attachments/assets/5aec82c1-382b-4b0e-af86-3a9ee9e94712" />
 
 The context diagram represents the TECHCUP Football Platform as the central system responsible for managing the semester football tournament. The diagram identifies the main external actors that interact with the system, including participants, captains, organizers, referees, administrators, and the payment coordinator.
 
