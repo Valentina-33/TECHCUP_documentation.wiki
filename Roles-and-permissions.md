@@ -26,7 +26,7 @@ These permissions ensure that users can only perform actions appropriate to thei
 | Manage roles and permissions | | | | | ✓ |
 | Monitor audit logs | | | | | ✓ |
 
-## Relationship with use case diagrams
+## Use case diagrams
 
 The permissions described above correspond to the interactions illustrated in the use case diagrams included in the project documentation.
 
