@@ -30,7 +30,7 @@ Below is the list of all requirements classified according to their type.
 | FR-19              | Knockout bracket generation                                |
 | FR-20              | Tournament statistics consultation                         |
 
-## Non-Functional Requirements
+## Non-functional requirements
 
 | ID | Requirement Name |
 |----|------------------|
