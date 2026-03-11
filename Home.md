@@ -11,4 +11,4 @@ statistics tracking, and tournament organization.
 - Functional requirements
 - Non-Functional requirements
 - User stories
-- Use cases
+- Roles and permissions with use cases
