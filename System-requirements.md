@@ -34,12 +34,12 @@ Below is the list of all requirements classified according to their type.
 
 | ID | Requirement Name |
 |----|------------------|
-| NFR-01 |  Role-Based Access Control |
-| NFR-02 | Audit Logging |
-| NFR-03 | REST API Architecture |
-| NFR-04 | Layered Backend Architecture |
-| NFR-05 | Web Frontend Technology |
-| NFR-06 | Database Technology |
+| NFR-01 |  Role-Based access control |
+| NFR-02 | Audit logging |
+| NFR-03 | REST API architecture |
+| NFR-04 | Layered backend architecture |
+| NFR-05 | Web frontend technology |
+| NFR-06 | Database technology |
 
 
 ## FR-01 - User registration
@@ -353,7 +353,7 @@ FR-10 - Payment receipt upload
 | **Postconditions** | *Users interact with the system through a web-based interface.* |
 
 
-## NFR-06 - Databse technology
+## NFR-06 - Database technology
 | Field | Description |
 |------|-------------|
 | **ID** | NFR-06 |
