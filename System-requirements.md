@@ -55,7 +55,9 @@ Below is the list of all requirements classified according to their type.
 | **Preconditions** | *The user must belong to one of the allowed categories: student, graduate, professor, administrative staff member or family member.* |
 | **Actor** | *Participant* |
 | **Main flow** | 1. The actor accesses the registration page. <br>2. The actor enters the required personal information. <br>3. The actor submits the registration form. <br>4. The system validates the information. <br>5. The system creates the user account successfully. |
-| **Use case diagram** | *Imagen RF-01 disponible en carpeta /uml*  ![RF-01](../uml/RF-1.jpeg)|
+| **Use case diagram** | 
+<img width="488" height="199" alt="image" src="https://github.com/user-attachments/assets/9a4622bd-0a6d-4d04-ac6a-2bd0aeba049e" />
+|
 | **Postconditions** | *The user account is created and the participant access the system.* |
 
 ## FR-02 - User authentication
