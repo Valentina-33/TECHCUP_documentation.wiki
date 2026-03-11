@@ -34,14 +34,12 @@ Below is the list of all requirements classified according to their type.
 
 | ID | Requirement Name |
 |----|------------------|
-| NFR-01 | Institutional Authentication |
-| NFR-02 | External Email Authentication |
-| NFR-03 | Role-Based Access Control |
-| NFR-04 | Audit Logging |
-| NFR-05 | REST API Architecture |
-| NFR-06 | Layered Backend Architecture |
-| NFR-07 | Web Frontend Technology |
-| NFR-08 | Database Technology |
+| NFR-01 |  Role-Based Access Control |
+| NFR-02 | Audit Logging |
+| NFR-03 | REST API Architecture |
+| NFR-04 | Layered Backend Architecture |
+| NFR-05 | Web Frontend Technology |
+| NFR-06 | Database Technology |
 
 
 ## FR-01 - User registration
