@@ -53,7 +53,7 @@ Below is the list of all requirements classified according to their type.
 | *Requirement name** | User registration |
 | **Description** | *The system must allow users to register using institutional email accounts (students, graduates, professors, administrative staff) or personal Gmail accounts for family members.* |
 | **Preconditions** | *The user must belong to one of the allowed categories: student, graduate, professor, administrative staff member or family member.* |
-| **Actor** | *Player* |
+| **Actor** | *Participant* |
 | **Main flow** | 1. The actor accesses the registration page. <br>2. The actor enters the required personal information. <br>3. The actor submits the registration form. <br>4. The system validates the information. <br>5. The system creates the user account successfully. |
 | **Use case diagram** | <img width="488" height="199" alt="image" src="https://github.com/user-attachments/assets/9a4622bd-0a6d-4d04-ac6a-2bd0aeba049e" /> |
 | **Postconditions** | *The user account is created and the participant access the system.* |
@@ -65,7 +65,7 @@ Below is the list of all requirements classified according to their type.
 | **Requirement name** | User authentication |
 | **Description** | *The system must allow registered users to authenticate in the platform using their credentials in order to access the system functionalities according to their role.* |
 | **Preconditions** | *The user must already be registered in the system and have valid login credentials.* |
-| **Actor** | *Participant: Captain, Organizer, Referee, Administrator* |
+| **Actor** | *Participant, Captain, Organizer, Referee, Administrator* |
 | **Main flow** | 1. The actor accesses the login page. <br>2. The actor enters their credentials. <br>3. The system validates the credentials. <br>4. The system grants access according to the user's role. |
 | **Use case diagram** | *Image FR-02 available in folder /uml* ![FR-02](../uml/RF-02.jpeg) |
 | **Postconditions** | *The authenticated user gains access to the platform and can interact with the system according to their permissions.* |
