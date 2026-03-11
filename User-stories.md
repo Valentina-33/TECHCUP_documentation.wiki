@@ -22,7 +22,7 @@
 | US-18 | NFR-04 |
 
 
-## Links between user stories and funtional and non-functional requirements
+## Links between user stories and funtional and/or non-functional requirements
 
 Here we present the user stories defined by our team. Each user story is linked with at leat one functional requirement.
 
