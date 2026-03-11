@@ -94,7 +94,7 @@ Below is the list of all requirements classified according to their type.
 | **Use case diagram** | *Image FR-04 available in folder /uml* ![FR-04](../uml/RF-04.jpeg) |
 | **Postconditions** | *The participant appears as available for team recruitment searches performed by captains.* |
 
-##FR-05 - Team creation
+## FR-05 - Team creation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-05 |
