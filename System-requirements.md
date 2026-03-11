@@ -142,7 +142,7 @@ Below is the list of all requirements classified according to their type.
 | **Use case diagram** | *Image FR-08 available in folder /uml* ![FR-08](../uml/RF-08.jpeg) |
 | **Postconditions** | *If accepted, the participant becomes a member of the team.* |
 
-FR-09 - Team membership validation
+## FR-09 - Team membership validation
 | Field | Description |
 |------|-------------|
 | **ID** | FR-09 |
@@ -154,7 +154,7 @@ FR-09 - Team membership validation
 | **Use case diagram** | *Image FR-09 available in folder /uml* ![FR-09](../uml/RF-09.jpeg) |
 | **Postconditions** | *The participant is successfully added to the team or the system prevents the action if the validation rules are not satisfied.* |
 
-FR-10 - Payment receipt upload
+## FR-10 - Payment receipt upload
 | Field | Description |
 |------|-------------|
 | **ID** | FR-10 |
