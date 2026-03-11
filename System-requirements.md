@@ -1,3 +1,11 @@
+This page contains the defined functional and non-functional requirements of the TECHCUP Football Platform.
+
+Functional requirements describe the system functionalities and services that must be provided to support tournament organization and participant interaction.
+
+Non-functional requirements describe the quality attributes, constraints, and operational characteristics that the system must satisfy.
+
+Below is the list of all requirements classified according to their type.
+
 ## Functional requirements list
 | ID                 | Requirement name                                           |
 |--------------------|------------------------------------------------------------|
@@ -22,6 +30,19 @@
 | FR-19              | Knockout bracket generation                                |
 | FR-20              | Tournament statistics consultation                         |
 
+## Non-Functional Requirements
+
+| ID | Requirement Name |
+|----|------------------|
+| NFR-01 | Institutional Authentication |
+| NFR-02 | External Email Authentication |
+| NFR-03 | Role-Based Access Control |
+| NFR-04 | Audit Logging |
+| NFR-05 | REST API Architecture |
+| NFR-06 | Layered Backend Architecture |
+| NFR-07 | Web Frontend Technology |
+| NFR-08 | Database Technology |
+
 
 ## FR-01 - User registration
 
@@ -29,7 +50,7 @@
 |------|-------------|
 | **ID** | FR-01 |
 | *Requirement name** | User registration |
-| **Description** | *The system must allow users to register in the platform in order to participate in the tournament.* |
+| **Description** | *The system must allow users to register using institutional email accounts (students, graduates, professors, administrative staff) or personal Gmail accounts for family members.* |
 | **Preconditions** | *The user must belong to one of the allowed categories: student, graduate, professor, administrative staff member or family member.* |
 | **Actor** | *Participant* |
 | **Main flow** | 1. The actor accesses the registration page. <br>2. The actor enters the required personal information. <br>3. The actor submits the registration form. <br>4. The system validates the information. <br>5. The system creates the user account successfully. |
@@ -264,3 +285,84 @@ FR-10 - Payment receipt upload
 | **Main flow** | 1. The actor accesses the statistics section. <br>2. The actor selects the desired statistics category. <br>3. The system retrieves and displays the statistics. |
 | **Use case diagram** | *Image FR-20 available in folder /uml* ![FR-20](../uml/RF-20.jpeg) |
 | **Postconditions** | *The requested tournament statistics are displayed to the user.* |
+
+
+## NFR-01 - Role-based access control
+
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-01 |
+| **Requirement Name** | Role-based access control |
+| **Description** | *The system must enforce role-based access control to ensure that users can only access functionalities permitted by their role.* |
+| **Preconditions** | *Users must be authenticated in the system.* |
+| **Actor** | *Administrator* |
+| **Main Flow** | 1. A user attempts to access a system function. <br>2. The system verifies the user role. <br>3. The system checks whether the role has permission for the requested action. <br>4. The system allows or denies access accordingly. |
+| **Use Case Diagram** | *Image NFR-03 available in folder /uml* |
+| **Postconditions** | *System access is restricted according to the permissions assigned to each role.* |
+
+
+## NFR-02 - Audit logging
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-02 |
+| **Requirement Name** | Audit logging |
+| **Description** | *The system must maintain audit logs of relevant actions performed by users in order to ensure traceability and security monitoring.* |
+| **Preconditions** | *Users must be interacting with the platform.* |
+| **Actor** | *Administrator* |
+| **Main Flow** | 1. A user performs an action within the system. <br>2. The system records the action in the audit log. <br>3. The administrator can consult the recorded logs. |
+| **Use Case Diagram** | *Image NFR-04 available in folder /uml* |
+| **Postconditions** | *Relevant system actions are recorded and available for administrative monitoring.* |
+
+
+## NFR-03 - REST API architecture
+
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-03 |
+| **Requirement Name** | REST API architecture |
+| **Description** | *The backend of the system must expose its functionality through a REST API to enable communication between the frontend and backend services.* |
+| **Preconditions** | *The system backend must be deployed and available.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. The frontend sends a request to the REST API. <br>2. The backend processes the request. <br>3. The system returns a response to the client application. |
+| **Use Case Diagram** | *Not applicable for architectural requirement.* |
+| **Postconditions** | *System services are accessible through RESTful endpoints.* |
+
+
+## NFR-04 - Layered backend architecture
+
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-04 |
+| **Requirement Name** | Layered backend architecture |
+| **Description** | *The backend must follow a layered architecture separating controllers, adapters, business logic, and data access components.* |
+| **Preconditions** | *The system architecture must be defined.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. The system receives a request. <br>2. The controller processes the request. <br>3. The business logic layer handles the operation. <br>4. The data layer stores or retrieves information. |
+| **Use Case Diagram** | *Not applicable for architectural requirement.* |
+| **Postconditions** | *System components interact through well-defined architectural layers.* |
+
+
+## NFR-05 - Web frontend technology
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-05 |
+| **Requirement Name** | Web frontend technology |
+| **Description** | *The frontend must be implemented as a web application using React and TypeScript.* |
+| **Preconditions** | *Frontend development environment must be configured.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. The user accesses the web platform. <br>2. The React application renders the interface. <br>3. The frontend communicates with the backend through API requests. |
+| **Use Case Diagram** | *Not applicable for technological requirement.* |
+| **Postconditions** | *Users interact with the system through a web-based interface.* |
+
+
+## NFR-06 - Databse technology
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-06 |
+| **Requirement Name** | Database technology |
+| **Description** | *The system must store and manage persistent data using PostgreSQL as the database management system.* |
+| **Preconditions** | *The database service must be available.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. The system receives a request to store or retrieve data. <br>2. The backend communicates with the database. <br>3. The database returns the requested information. |
+| **Use Case Diagram** | *Not applicable for technological requirement.* |
+| **Postconditions** | *System data is persistently stored and retrievable.* |
