@@ -3,7 +3,7 @@
 |--------------------|------------------------------------------------------------|
 | FR-01              | User registration                                          |
 | FR-02              | User authentication                                        | 
-| FR-03              | Sports progile management                                  |
+| FR-03              | Sports profile management                                  |
 | FR-04              | Player availability management                             |
 | FR-05              | Team creation                                              |
 | FR-06              | Team configuration                                         |
