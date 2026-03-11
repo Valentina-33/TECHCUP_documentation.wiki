@@ -34,7 +34,7 @@ Below is the list of all requirements classified according to their type.
 
 | ID | Requirement Name |
 |----|------------------|
-| NFR-01 |  Role-Based access control |
+| NFR-01 | Role-based access control |
 | NFR-02 | Audit logging |
 | NFR-03 | REST API architecture |
 | NFR-04 | Layered backend architecture |
