@@ -53,11 +53,9 @@ Below is the list of all requirements classified according to their type.
 | *Requirement name** | User registration |
 | **Description** | *The system must allow users to register using institutional email accounts (students, graduates, professors, administrative staff) or personal Gmail accounts for family members.* |
 | **Preconditions** | *The user must belong to one of the allowed categories: student, graduate, professor, administrative staff member or family member.* |
-| **Actor** | *Participant* |
+| **Actor** | *Player* |
 | **Main flow** | 1. The actor accesses the registration page. <br>2. The actor enters the required personal information. <br>3. The actor submits the registration form. <br>4. The system validates the information. <br>5. The system creates the user account successfully. |
-| **Use case diagram** | 
-<img width="488" height="199" alt="image" src="https://github.com/user-attachments/assets/9a4622bd-0a6d-4d04-ac6a-2bd0aeba049e" />
-|
+| **Use case diagram** | <img width="488" height="199" alt="image" src="https://github.com/user-attachments/assets/9a4622bd-0a6d-4d04-ac6a-2bd0aeba049e" /> |
 | **Postconditions** | *The user account is created and the participant access the system.* |
 
 ## FR-02 - User authentication
