@@ -6,10 +6,10 @@ statistics tracking, and tournament organization.
 
 ## Documentation
 
-- System Context
+- System context
 - Actors
-- Functional Requirements
-- Non-Functional Requirements
-- User Stories
-- Use Cases
+- Functional requirements
+- Non-Functional requirements
+- User stories
+- Use cases
 - Diagrams
