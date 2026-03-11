@@ -4,8 +4,6 @@ These permissions ensure that users can only perform actions appropriate to thei
 
 ## Roles and permissions matrix
 
-## Roles and Permissions Matrix
-
 | Functionality | Participant | Captain | Organizer | Referee | Administrator |
 |---------------|------------|--------|-----------|---------|---------------|
 | Register account | ✓ | ✓ | ✓ | ✓ | ✓ |
