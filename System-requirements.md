@@ -2,7 +2,7 @@ This page contains the defined functional and non-functional requirements of the
 
 Functional requirements describe the system functionalities and services that must be provided to support tournament organization and participant interaction.
 
-Non-functional requirements describe the quality attributes, constraints, and operational characteristics that the system must satisfy.
+Non-functional requirements describe the quality attributes and architectural constraints that the TECHCUP system must satisfy in order to ensure reliability, security, and proper system operation.
 
 Below is the list of all requirements classified according to their type.
 
@@ -40,6 +40,9 @@ Below is the list of all requirements classified according to their type.
 | NFR-04 | Layered backend architecture |
 | NFR-05 | Web frontend technology |
 | NFR-06 | Database technology |
+| NFR-07 | System Performance |
+| NFR-08 | System Availability |
+| NFR-09 | System Security |
 
 
 ## FR-01 - User registration
@@ -364,3 +367,44 @@ FR-10 - Payment receipt upload
 | **Main Flow** | 1. The system receives a request to store or retrieve data. <br>2. The backend communicates with the database. <br>3. The database returns the requested information. |
 | **Use Case Diagram** | *Not applicable for technological requirement.* |
 | **Postconditions** | *System data is persistently stored and retrievable.* |
+
+
+## NFR-07 - System performance
+
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-07 |
+| **Requirement Name** | System performance |
+| **Description** | *The system must process user requests efficiently and return responses within an acceptable time limit under normal operating conditions.* |
+| **Preconditions** | *The system is running and receiving requests from users.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. A user performs an action on the platform. <br>2. The system processes the request. <br>3. The system returns a response to the user interface within the defined response time. |
+| **Use Case Diagram** | *Not applicable for performance requirement.* |
+| **Postconditions** | *User requests are processed and responses are delivered without noticeable delay.* |
+
+
+## NFR-08 - System availability
+
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-08 |
+| **Requirement Name** | System availability |
+| **Description** | *The system must remain available for users during the tournament registration and operation periods.* |
+| **Preconditions** | *The system infrastructure must be deployed and operational.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. Users access the platform. <br>2. The system processes requests continuously during operational hours. <br>3. The system remains accessible to users without unexpected interruptions. |
+| **Use Case Diagram** | *Not applicable for availability requirement.* |
+| **Postconditions** | *Users can access the platform whenever the system is expected to be operational.* |
+
+
+## NFR-09 - System security
+| Field | Description |
+|------|-------------|
+| **ID** | NFR-09 |
+| **Requirement Name** | System security |
+| **Description** | *The system must protect user information and system resources by enforcing secure authentication and authorization mechanisms.* |
+| **Preconditions** | *Users must attempt to access protected resources within the platform.* |
+| **Actor** | *System* |
+| **Main Flow** | 1. A user attempts to access a system resource. <br>2. The system verifies authentication credentials. <br>3. The system checks the user's permissions. <br>4. The system allows or denies access accordingly. |
+| **Use Case Diagram** | *Not applicable for security requirement.* |
+| **Postconditions** | *System resources remain protected and only authorized users can access restricted functionalities.* |
