@@ -50,7 +50,7 @@ Below is the list of all requirements classified according to their type.
 | Field| Description |
 |------|-------------|
 | **ID** | FR-01 |
-| *Requirement name** | User registration |
+| **Requirement name** | User registration |
 | **Description** | *The system must allow users to register using institutional email accounts (students, graduates, professors, administrative staff) or personal Gmail accounts for family members.* |
 | **Preconditions** | *The user must belong to one of the allowed categories: student, graduate, professor, administrative staff member or family member.* |
 | **Actor** | *Participant* |
